@@ -60,6 +60,7 @@ export const routes: Routes = [
   },
   {
     path: 'whishlist',
+    canActivate:[loggedGuard],
     loadComponent: () =>
       import('./features/wishlist/pages/wishlist/wishlist.component').then(
         (m) => m.WishlistComponent,

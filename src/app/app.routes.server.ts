@@ -7,8 +7,7 @@ export const serverRoutes: ServerRoute[] = [
 
   { path:'cart',renderMode: RenderMode.Client},
   { path:'wishlist',renderMode: RenderMode.Server},
-  { path:'allorders',renderMode: RenderMode.Server},
-  { path:'checkout/:id',renderMode: RenderMode.Server},
+  { path:'checkout',renderMode: RenderMode.Server},
 
 
   { path:'',renderMode: RenderMode.Server},
