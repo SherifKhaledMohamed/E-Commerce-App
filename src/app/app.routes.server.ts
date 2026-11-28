@@ -6,9 +6,9 @@ export const serverRoutes: ServerRoute[] = [
   { path:'forget',renderMode: RenderMode.Prerender},
 
   { path:'cart',renderMode: RenderMode.Client},
-  { path:'wishlist',renderMode: RenderMode.Client},
-  { path:'allorders',renderMode: RenderMode.Client},
-  { path:'checkout/:id',renderMode: RenderMode.Client},
+  { path:'wishlist',renderMode: RenderMode.Server},
+  { path:'allorders',renderMode: RenderMode.Server},
+  { path:'checkout/:id',renderMode: RenderMode.Server},
 
 
   { path:'',renderMode: RenderMode.Server},
