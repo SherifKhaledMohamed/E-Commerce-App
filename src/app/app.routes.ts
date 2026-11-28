@@ -59,7 +59,7 @@ export const routes: Routes = [
       import('./features/auth/pages/changepassword/changepassword.component').then((m) => m.ChangepasswordComponent),
   },
   {
-    path: 'whishlist',
+    path: 'wishlist',
     canActivate:[loggedGuard],
     loadComponent: () =>
       import('./features/wishlist/pages/wishlist/wishlist.component').then(
